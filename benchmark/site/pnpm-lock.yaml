@@ -27,8 +27,8 @@ importers:
         specifier: 1.7.1
         version: 1.7.1(@unovis/ts@1.7.1)(vue@3.5.18)
       '@wil-works/evoke-charts':
-        specifier: 1.0.0
-        version: 1.0.0(vue@3.5.18)
+        specifier: 1.1.0
+        version: 1.1.0(vue@3.5.18)
       ag-charts-community:
         specifier: 14.2.0
         version: 14.2.0
@@ -1008,8 +1008,8 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
-  '@wil-works/evoke-charts@1.0.0':
-    resolution: {integrity: sha512-mqAa7prAomOcZfrATMLmEwMrOyGBSDPKClzijcqBTGcnwLCbIB0m3Nuv6+4tHpA9jruzjjPVVaK32dyDuwbOUw==}
+  '@wil-works/evoke-charts@1.1.0':
+    resolution: {integrity: sha512-Hea4K9PSjb+977rL9LKH2Dver4xLKDUdQf4Fq0gJ9+JHjnlzLF5PfFr881uK27+daayq9cdpJPMaUFFkq+CXHQ==}
     peerDependencies:
       vue: ^3.5.0
 
@@ -2934,7 +2934,7 @@ snapshots:
     dependencies:
       vue: 3.5.18
 
-  '@wil-works/evoke-charts@1.0.0(vue@3.5.18)':
+  '@wil-works/evoke-charts@1.1.0(vue@3.5.18)':
     dependencies:
       vue: 3.5.18
 
