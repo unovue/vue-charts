@@ -80,52 +80,52 @@ export const features = {
     rendering: {
       support: 'yes',
       value: 'Canvas 2D, zero runtime dependencies',
-      source: 'https://evoke-charts.wil-works.com/guide/install',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
     },
     typescript: {
       support: 'yes',
       value: 'Ships its own type declarations',
-      source: 'https://github.com/willove/evoke-ui/blob/main/packages/evoke-charts/package.json',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
     },
     ssr: {
       support: 'partial',
       value: 'Server-renders a sized placeholder, canvas paints on the client',
-      source: 'https://evoke-charts.wil-works.com/guide/integration',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/integration.md',
     },
     theming: {
       support: 'yes',
       value: 'Design tokens (--ev-color-*) and built-in palettes',
-      source: 'https://evoke-charts.wil-works.com/guide/theme',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/theme.md',
     },
     darkMode: {
       support: 'yes',
       value: 'Follows html.dark; charts pick dark series colors',
-      source: 'https://evoke-charts.wil-works.com/guide/theme',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/theme.md',
     },
     animatedUpdates: {
       support: 'yes',
       value: 'Data changes animate by default (rAF tween)',
-      source: 'https://evoke-charts.wil-works.com/chart/api',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/api.md',
     },
     responsive: {
       support: 'yes',
       value: 'ResizeObserver, follows its container',
-      source: 'https://evoke-charts.wil-works.com/chart/api',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/src/chart.vue',
     },
     composability: {
       support: 'no',
       value: 'One options object per chart (ECharts-style)',
-      source: 'https://evoke-charts.wil-works.com/chart/api',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/api.md',
     },
     a11y: {
       support: 'partial',
       value: 'ARIA label, aria-live announcements, keyboard traversal on supported charts',
-      source: 'https://evoke-charts.wil-works.com/chart/interaction',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/interaction.md',
     },
     treeShaking: {
       support: 'partial',
       value: 'Named exports, single component ships all renderers',
-      source: 'https://evoke-charts.wil-works.com/guide/install',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
     },
     agentSupport: {
       support: 'yes',
@@ -597,6 +597,7 @@ export const downloads = {
   source: 'https://api.npmjs.org/downloads/point/2026-10-19:2026-10-25/',
   packages: {
     'vccs': { name: 'vccs', count: 5345 },
+    'evoke-charts': { name: '@wil-works/evoke-charts', count: 14 },
     'chartjs': { name: 'vue-chartjs', count: 595727 },
     'echarts': { name: 'vue-echarts', count: 330847 },
     'unovis': { name: '@unovis/vue', count: 122212 },
