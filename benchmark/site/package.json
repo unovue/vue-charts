@@ -31,7 +31,7 @@
     "vue-chartjs": "5.3.4",
     "vue-data-ui": "3.28.7",
     "vue-echarts": "8.3.2",
-    "@wil-works/evoke-charts": "1.1.0"
+    "@wil-works/evoke-charts": "1.2.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.0.10",

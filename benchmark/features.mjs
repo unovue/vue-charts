@@ -80,52 +80,52 @@ export const features = {
     rendering: {
       support: 'yes',
       value: 'Canvas 2D, zero runtime dependencies',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/packages/evoke-charts/package.json',
     },
     typescript: {
       support: 'yes',
       value: 'Ships its own type declarations',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/packages/evoke-charts/package.json',
     },
     ssr: {
       support: 'partial',
       value: 'Server-renders a sized placeholder, canvas paints on the client',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/integration.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/guide/integration.md',
     },
     theming: {
       support: 'yes',
       value: 'Design tokens (--ev-color-*) and built-in palettes',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/theme.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/guide/theme.md',
     },
     darkMode: {
       support: 'yes',
       value: 'Follows html.dark; charts pick dark series colors',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/guide/theme.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/guide/theme.md',
     },
     animatedUpdates: {
       support: 'yes',
       value: 'Data changes animate by default (rAF tween)',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/api.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/chart/api.md',
     },
     responsive: {
       support: 'yes',
       value: 'ResizeObserver, follows its container',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/src/chart.vue',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/packages/evoke-charts/src/chart.vue',
     },
     composability: {
       support: 'no',
       value: 'One options object per chart (ECharts-style)',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/api.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/chart/api.md',
     },
     a11y: {
       support: 'partial',
       value: 'ARIA label, aria-live announcements, keyboard traversal on supported charts',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/docs-charts/chart/interaction.md',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/docs-charts/chart/interaction.md',
     },
     treeShaking: {
       support: 'partial',
       value: 'Named exports, single component ships all renderers',
-      source: 'https://github.com/willove/evoke-ui/blob/v1.2.0/packages/evoke-charts/package.json',
+      source: 'https://github.com/willove/evoke-ui/blob/v1.3.0/packages/evoke-charts/package.json',
     },
     agentSupport: {
       support: 'yes',

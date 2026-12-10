@@ -24,8 +24,8 @@
       "gzipBytes": 110300,
       "viteGzipBytes": 121398,
       "animated": true,
-      "enterFrames": 39,
-      "updateFrames": 16,
+      "enterFrames": 56,
+      "updateFrames": 30,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -43,8 +43,8 @@
       "gzipBytes": 84213,
       "viteGzipBytes": 92011,
       "animated": true,
-      "enterFrames": 38,
-      "updateFrames": 16,
+      "enterFrames": 54,
+      "updateFrames": 30,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -62,8 +62,8 @@
       "gzipBytes": 61765,
       "viteGzipBytes": 74754,
       "animated": true,
-      "enterFrames": 31,
-      "updateFrames": 30,
+      "enterFrames": 41,
+      "updateFrames": 61,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -81,8 +81,8 @@
       "gzipBytes": 183538,
       "viteGzipBytes": 199681,
       "animated": true,
-      "enterFrames": 31,
-      "updateFrames": 16,
+      "enterFrames": 44,
+      "updateFrames": 31,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -93,14 +93,14 @@
       "reference": false,
       "label": "@wil-works/evoke-charts: one options object, all renderers included",
       "versions": {
-        "@wil-works/evoke-charts": "1.1.0"
+        "@wil-works/evoke-charts": "1.2.0"
       },
-      "minBytes": 205733,
-      "gzipBytes": 68349,
-      "viteGzipBytes": 69736,
+      "minBytes": 208986,
+      "gzipBytes": 69471,
+      "viteGzipBytes": 71047,
       "animated": true,
-      "enterFrames": 35,
-      "updateFrames": 40,
+      "enterFrames": 50,
+      "updateFrames": 73,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -119,7 +119,7 @@
       "viteGzipBytes": 75599,
       "animated": true,
       "enterFrames": 1,
-      "updateFrames": 18,
+      "updateFrames": 37,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -138,7 +138,7 @@
       "viteGzipBytes": 47776,
       "animated": true,
       "enterFrames": 1,
-      "updateFrames": 7,
+      "updateFrames": 12,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -199,7 +199,7 @@
       "viteGzipBytes": 166328,
       "animated": true,
       "enterFrames": 1,
-      "updateFrames": 10,
+      "updateFrames": 18,
       "rendered": true,
       "hover": true,
       "omits": []
@@ -261,8 +261,8 @@
       "gzipBytes": 110950,
       "viteGzipBytes": null,
       "animated": true,
-      "enterFrames": 44,
-      "updateFrames": 46,
+      "enterFrames": 85,
+      "updateFrames": 90,
       "rendered": true,
       "hover": true,
       "omits": []

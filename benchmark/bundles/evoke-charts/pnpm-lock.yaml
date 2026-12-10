@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@wil-works/evoke-charts':
-        specifier: 1.1.0
-        version: 1.1.0(vue@3.5.18)
+        specifier: 1.2.0
+        version: 1.2.0(vue@3.5.18)
       vue:
         specifier: 3.5.18
         version: 3.5.18
@@ -66,8 +66,8 @@ packages:
   '@vue/shared@3.5.18':
     resolution: {integrity: sha512-cZy8Dq+uuIXbxCZpuLd2GJdeSO/lIzIspC2WtkqIpje5QyFbvLaI5wZtdUjLHjGZrlVX6GilejatWwVYYRc8tA==}
 
-  '@wil-works/evoke-charts@1.1.0':
-    resolution: {integrity: sha512-Hea4K9PSjb+977rL9LKH2Dver4xLKDUdQf4Fq0gJ9+JHjnlzLF5PfFr881uK27+daayq9cdpJPMaUFFkq+CXHQ==}
+  '@wil-works/evoke-charts@1.2.0':
+    resolution: {integrity: sha512-8z8c1sYlnBXT56Bbf4kb2+2Vcs7MZyxsl5sayHrhs8G+MS+1hq1D6uUaeZJqEXTbZef0DT7o9w8l+Wsude6FGg==}
     peerDependencies:
       vue: ^3.5.0
 
@@ -179,7 +179,7 @@ snapshots:
 
   '@vue/shared@3.5.18': {}
 
-  '@wil-works/evoke-charts@1.1.0(vue@3.5.18)':
+  '@wil-works/evoke-charts@1.2.0(vue@3.5.18)':
     dependencies:
       vue: 3.5.18
 
