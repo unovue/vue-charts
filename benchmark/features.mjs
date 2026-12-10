@@ -76,6 +76,63 @@ export const features = {
       source: 'https://github.com/unovue/vue-charts/blob/v1.0.0/skills/vccs-usage/SKILL.md',
     },
   },
+  'evoke-charts': {
+    rendering: {
+      support: 'yes',
+      value: 'Canvas 2D, zero runtime dependencies',
+      source: 'https://evoke-charts.wil-works.com/guide/install',
+    },
+    typescript: {
+      support: 'yes',
+      value: 'Ships its own type declarations',
+      source: 'https://github.com/willove/evoke-ui/blob/main/packages/evoke-charts/package.json',
+    },
+    ssr: {
+      support: 'partial',
+      value: 'Server-renders a sized placeholder, canvas paints on the client',
+      source: 'https://evoke-charts.wil-works.com/guide/integration',
+    },
+    theming: {
+      support: 'yes',
+      value: 'Design tokens (--ev-color-*) and built-in palettes',
+      source: 'https://evoke-charts.wil-works.com/guide/theme',
+    },
+    darkMode: {
+      support: 'yes',
+      value: 'Follows html.dark; charts pick dark series colors',
+      source: 'https://evoke-charts.wil-works.com/guide/theme',
+    },
+    animatedUpdates: {
+      support: 'yes',
+      value: 'Data changes animate by default (rAF tween)',
+      source: 'https://evoke-charts.wil-works.com/chart/api',
+    },
+    responsive: {
+      support: 'yes',
+      value: 'ResizeObserver, follows its container',
+      source: 'https://evoke-charts.wil-works.com/chart/api',
+    },
+    composability: {
+      support: 'no',
+      value: 'One options object per chart (ECharts-style)',
+      source: 'https://evoke-charts.wil-works.com/chart/api',
+    },
+    a11y: {
+      support: 'partial',
+      value: 'ARIA label, aria-live announcements, keyboard traversal on supported charts',
+      source: 'https://evoke-charts.wil-works.com/chart/interaction',
+    },
+    treeShaking: {
+      support: 'partial',
+      value: 'Named exports, single component ships all renderers',
+      source: 'https://evoke-charts.wil-works.com/guide/install',
+    },
+    agentSupport: {
+      support: 'yes',
+      value: 'Official MCP server (10 tools), llms.txt, agent skill',
+      source: 'https://evoke-charts.wil-works.com/llms.txt',
+    },
+  },
   'chartjs': {
     rendering: {
       support: 'yes',

@@ -92,6 +92,18 @@ export const libraries = [
     builds: [{ ...line, id: 'default', label: 'vue-echarts + echarts/core, registered components only' }],
   },
   {
+    id: 'evoke-charts',
+    name: 'Evoke Charts',
+    packages: ['@wil-works/evoke-charts'],
+    renderer: 'Canvas',
+    license: 'MIT',
+    docs: 'https://evoke-charts.wil-works.com',
+    limits: {
+      'radial-bar': unsupported('Evoke Charts has no radial bar type; its rose chart is a different shape.', 'https://evoke-charts.wil-works.com/chart/api'),
+    },
+    builds: [{ ...line, id: 'default', label: '@wil-works/evoke-charts: one options object, all renderers included' }],
+  },
+  {
     id: 'unovis',
     name: 'Unovis',
     packages: ['@unovis/ts', '@unovis/vue'],

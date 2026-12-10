@@ -1,0 +1,9 @@
+{
+  "name": "bundle-evoke-charts",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@wil-works/evoke-charts": "1.0.0",
+    "vue": "3.5.18"
+  }
+}
